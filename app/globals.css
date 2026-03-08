@@ -1,0 +1,26 @@
+:root {
+  --primary-1: #3EC6B6;
+  --primary-2: #8B6DFF;
+  --accent-1: #FF8A65;
+  --accent-2: #5DA9FF;
+  --accent-3: #4CD3A1;
+  --neutral-border: #E6EAF0;
+  --neutral-surface: #FFFFFF;
+  --neutral-background: #F7F9FB;
+  --neutral-primary-text: #1F2933;
+  --neutral-secondary-text: #6B7280;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background: var(--neutral-background);
+  font-family: "Inter", sans-serif;
+}
